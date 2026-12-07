@@ -1,15 +1,38 @@
 {
   "name": "zvx-cli",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "ZVX AI CLI — terminal AI untuk semua provider, dengan mode agen berizin",
-  "bin": { "zvx": "bin/zvx.js" },
-  "scripts": { "postinstall": "node scripts/install.js" },
-  "files": ["bin/zvx.js", "scripts/install.js", "README.md", "LICENSE"],
-  "engines": { "node": ">=16" },
+  "bin": {
+    "zvx": "bin/zvx.js"
+  },
+  "files": [
+    "bin/zvx.js",
+    "lib/fetch-binary.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
   "license": "MIT",
   "author": "Iky Dev",
-  "keywords": ["ai", "cli", "tui", "llm", "terminal", "openai", "anthropic", "gemini"],
+  "keywords": [
+    "ai",
+    "cli",
+    "tui",
+    "llm",
+    "terminal",
+    "openai",
+    "anthropic",
+    "gemini"
+  ],
   "homepage": "https://github.com/zyvex-star/zvx-cli",
-  "repository": { "type": "git", "url": "git+https://github.com/zyvex-star/zvx-cli.git" },
-  "bugs": { "url": "https://github.com/zyvex-star/zvx-cli/issues" }
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zyvex-star/zvx-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zyvex-star/zvx-cli/issues"
+  },
+  "binaryVersion": "0.2.0"
 }
