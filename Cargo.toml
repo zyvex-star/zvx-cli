@@ -4,6 +4,10 @@ version = "0.2.0"
 edition = "2021"
 description = "ZVX AI CLI — terminal AI untuk semua provider (Rust + Python)"
 license = "MIT"
+repository = "https://github.com/zyvex-star/zvx-cli"
+readme = "README.md"
+keywords = ["ai", "cli", "tui", "llm"]
+categories = ["command-line-utilities"]
 rust-version = "1.80"
 
 [dependencies]

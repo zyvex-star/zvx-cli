@@ -1,0 +1,31 @@
+[build-system]
+requires = ["maturin>=1.5,<2"]
+build-backend = "maturin"
+
+[project]
+name = "zvx-cli"
+description = "ZVX AI CLI — terminal AI untuk semua provider (OpenAI-compatible, Anthropic, Gemini), dengan mode agen berizin"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+authors = [{ name = "Iky Dev" }]
+keywords = ["ai", "cli", "tui", "llm", "terminal", "openai", "anthropic", "gemini"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Rust",
+  "Topic :: Software Development",
+]
+dynamic = ["version"]
+
+[project.urls]
+Homepage = "https://github.com/zyvex-star/zvx-cli"
+Source = "https://github.com/zyvex-star/zvx-cli"
+Issues = "https://github.com/zyvex-star/zvx-cli/issues"
+
+[tool.maturin]
+# Paket berisi biner Rust `zvx` (bukan modul Python); pip memasangnya ke folder bin
+bindings = "bin"
+strip = true

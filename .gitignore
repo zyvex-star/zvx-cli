@@ -1,2 +1,9 @@
 /target
 *.tmp
+.env
+zvx-*.md
+/dist-assets
+/dist
+npm/bin/zvx-bin
+npm/*.tgz
+__pycache__/

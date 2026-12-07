@@ -31,6 +31,8 @@ macOS dan Windows: *coming soon*.
 
 HTTPS memakai `rustls` dengan sertifikat bawaan, jadi **tidak butuh OpenSSL** (mengurangi risiko gagal build di Termux). Biner rilis ±5 MB.
 
+Setelah dirilis, tersedia juga lewat `npm install -g zvx-cli` dan `pip install zvx-cli` — langkah merilisnya ada di [RELEASING.md](RELEASING.md).
+
 ## Mulai cepat
 
 ```bash
